@@ -1,4 +1,4 @@
-Bienvenido a la Wiki de Programación Avanzada 2016-1.
+Bienvenido a la Wiki de Programación Avanzada 2016-2.
 
 ### Guías
 
