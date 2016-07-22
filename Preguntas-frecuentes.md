@@ -31,7 +31,7 @@ No, pues deberías empezar a intentar subir la actividad a las 16:50. Sólo si e
 
 ##### No subí la actividad en la carpeta correcta, ¿Hay algo que pueda hacer para no tener un 1.0?
 
-Si. En la recorrección deberás indicar lo que ocurrió y el hash del commit en que se subieron los archivos de la actividad. Tendrás un descuento por mal uso de `GIT`.
+Si. En la recorrección deberás indicar lo que ocurrió y el hash del commit en que se subieron los archivos de la actividad. Tendrás un descuento por mal uso de *git*.
 
 ##### Tengo un 1.0 porque aparezco ausente.
 
@@ -55,4 +55,4 @@ Debes mandar a recorregir en el plazo dado para ello.
 
 ##### Mi caso no aparece descrito acá
 
-Envía un correo al coordinador del curso explicando su caso. El correo está en el [README](../../blob/README.md) de este repositorio.
+Envía un correo al coordinador del curso explicando su caso. El correo está en el [README](../blob/master/README.md) de este repositorio.
