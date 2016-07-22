@@ -5,7 +5,7 @@
 
 ### Actividades y clases
 
-##### ¿Qué pasa si falto a una actividad? ¿La puedo recuperar?
+* **¿Qué pasa si falto a una actividad? ¿La puedo recuperar?**
 
 En ningún caso. Para el cálculo de la nota de actividades no se considera la peor nota. Esta nota que se borra es para cubrir los posibles imprevistos que tengan los alumnos.
 
@@ -19,7 +19,7 @@ Si, pero debes avisar a algún ayudante. Si estás con pareja también deberá c
 
 ##### Mi computador se murió y llevará un par de semanas arreglarlo, ¿Qué hago?
 
-Debes mandar un correo al coordinador del curso para evaluar tu caso (su correo aparece en el README de este repositorio). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
+Debes mandar un correo al coordinador del curso para evaluar tu caso (su correo aparece en el [README](../blob/master/README.md) de este repositorio). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
 
 ##### Se me olvidó traer mi computador, ¿Puedo trabajar con algún compañero en la actividad?
 
