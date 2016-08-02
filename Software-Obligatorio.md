@@ -107,11 +107,13 @@ Llegado el momento, te pediremos usar y desarrollar interfaces gráficas, para l
 
 ## Windows
 
-Pip nos dará una mano (el archivo es pesado y toma un tiempo en instalarse):
+Para instalar PyQt4 en Windows ve a [esta sección de esta página](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyqt4) y descarga la versión que necesitas. Como estamos trabajando en Python 3.5 necesitarás `PyQt4-4.11.4-cp35-none-win32.whl
+` (32 bits) o `PyQt4-4.11.4-cp35-none-win_amd64.whl` (64 bits). Una vez que descargues completamente el archivo usa `pip install` sobre la ruta al archivo que acabas de descargar:
 
 ```
-pip install -i https://pypi.binstar.org/petebachant/simple pyqt4
+pip install C:/.../PyQt4-4.11.4-cp35-none-win_amd64.whl
 ```
+
 
 ## Linux
 
