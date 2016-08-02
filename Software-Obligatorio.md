@@ -6,6 +6,16 @@ Ante cualquier error/duda que tengas **¡no dudes en avisarnos a través del for
 
 Una vez que termines las instalaciones recuerda revisar que puedes usar los programas desde consola y que la versión de Python es la correcta: `3.5.x`
 
+Puedes verificar la versión de python con los siguientes comandos:
+
+```
+python -V
+```
+
+```
+python3 -V
+```
+
 ## [Git](https://git-scm.com/)
 
 Git es un sistema distribuido de **control de versiones**, pero no te preocupes ahora. Durante la primera semana de clases tendremos una ayudantía de Git y aprenderás qué es, para qué sirve y cómo usarlo. Por ahora: a instalar!
