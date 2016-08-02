@@ -142,7 +142,7 @@ Y lo guardamos `CTRL+S` con el nombre `Python3.sublime-build`.
 
 Si tienes brew disponible:
 ```
-brew cask install sublime-text3
+brew cask install sublime-text
 ```
 
 También instalaremos las siguientes librerías para que nos ayudarán mantener un código bien formateado:
